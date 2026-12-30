@@ -1,0 +1,43 @@
+name: samaj_app
+description: 52/22 Kadva Patel Samaj App - White-label community management app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.2
+  drift: ^2.22.1
+  sqlite3_flutter_libs: ^0.5.26
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  google_fonts: ^6.2.1
+  firebase_core: ^3.8.1
+  firebase_messaging: ^15.1.6
+  local_auth: ^2.3.0
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+  mobile_scanner: ^6.0.2
+  share_plus: ^10.1.3
+  url_launcher: ^6.3.1
+  razorpay_flutter: ^1.3.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.22.1
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
